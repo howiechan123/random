@@ -1,0 +1,12 @@
+---
+:id: 78217925
+:submitters:
+- :name: Howie Chan
+  :email: howiechanhc@gmail.com
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2021-05-04 23:31:23.564936000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2021-05-04 16:31:23.564936000 Z
+:status: processed
+:score: 1000.0
